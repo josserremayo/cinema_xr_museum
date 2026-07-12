@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+ 
+  <!-- A VR Cinema Museum by Sofia Lopez - Jose L. Rubio - Mario Rajas - Manuel Gertrudix - Alberto Sánchez - Carlos Álvarez - M.C. Galvez - M.C. Gertrudis - Raúl Álvarez - Araceli Rodríguez .... - URJC-->
+ 
+  <head>
+    ...
+    <script src="https://aframe.io/releases/1.0.4/aframe.min.js"></script>
+    <script src="https://unpkg.com/aframe-babia-components/dist/aframe-babia-components.min.js"></script>
+    <script src="https://unpkg.com/aframe-environment-component@1.0.0/dist/aframe-environment-component.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/donmccurdy/aframe-extras@v6.1.0/dist/aframe-extras.min.js"></script>
+  </head>
+
+  <body>
+    <a-scene fog="type: exponential; color: #f4f2ff; density: 0.01; near: 0; far: 30">
+      
+      
+      <!-- Environment -->
+
+      <a-sky src="assets/" rotation="0 0 0"></a-sky>
+
+      <!-- Light  -->
+        
+      <a-light type="point" intensity="0.1" position="0 10 0" color ="#ffffff"></a-light>
+
+      
+     
+      <!-- Camera -->
+      <a-entity movement-controls="fly: false" position="0 0 0">
+        <a-entity camera position="0 1.6 0" look-controls></a-entity>
+        <a-entity cursor="rayOrigin:mouse"></a-entity>
+        <a-entity laser-controls="hand: right"></a-entity>
+      </a-entity>
+
+      <!-- Reference sphere-->
+       <a-sphere position="0 0 0" radius="0.2" color="#EF44EE" visible= "false"></a-sphere>
+      
+ 
+
+      
+
+    </a-scene>
+  </body>
+
+</html>
